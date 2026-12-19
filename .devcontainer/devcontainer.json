@@ -1,0 +1,13 @@
+{
+  "name": "Prayagraj Flutter Maps",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "vscode",
+  "postCreateCommand": "flutter pub get",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": { "label": "Flutter app", "onAutoForward": "notify" }
+  },
+  "customizations": {
+    "vscode": { "extensions": ["Dart-Code.flutter"] }
+  }
+}
